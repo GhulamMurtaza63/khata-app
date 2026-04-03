@@ -1,0 +1,61 @@
+{
+  "Dashboard": {
+    "greeting": "Assalamualaikum, {name}!",
+    "friday_blessing": "Jummah Mubarak!",
+    "reminders_pending": "Aaj ke din {count} reminders baqi hain.",
+    "milna_hai": "Milna Hai",
+    "dena_hai": "Dena Hai",
+    "total_amount": "Total Amount",
+    "naya_khata": "Naya Khata",
+    "entry": "Entry",
+    "voice": "Voice",
+    "ai_recommendation": "AI Business Suggestion",
+    "ai_cheeni_tip": "\"Agle hafte 20kg cheeni mangwa lein, demand barhne wali hai.\"",
+    "recent_activity": "Recent Activity",
+    "view_all": "Sab Dekhein",
+    "paisa_aaya": "Paisa Aaya",
+    "udhaar_diya": "Udhaar Diya"
+  },
+  "AddEntry": {
+    "title": "Naya Khata Entry",
+    "subtitle": "Quick Transaction",
+    "customer_name": "Customer ka Naam",
+    "amount": "Raqam (Rs.)",
+    "paisa_aaya": "PAISA AAYA",
+    "udhaar_diya": "UDHAAR DIYA",
+
+    "switch_to_voice": "Voice mode par aaiye",
+    "switch_to_typing": "Typing mode par aaiye",
+
+    "tap_to_speak": "Tapain aur Bolein",
+    "tap_to_stop": "Rokne ke liye tapain",
+    "tap_to_retry": "Dobara bolne ke liye tapain",
+    "listening": "Sun raha hoon...",
+    "voice_result": "Aap ne kaha:",
+    "voice_suggestion": "maslan, 'Ali 500 udhar'  ya  'Ahmed hazaar aaya'",
+    "record_again": "Dobara Record Karein",
+
+    "examples_label": "Yeh bol ke dekhein",
+    "example_1": "\"Ali panso udhar\"",
+    "example_2": "\"Ahmed do hazaar aaya\"",
+    "example_3": "\"Usman 1500 wapas\"",
+
+    "confidence_high": "✓ Sab kuch samajh aaya",
+    "confidence_medium": "Kuch cheez samajh aaya — zaroor check karein",
+    "confidence_low": "Kam samajh aaya — meherbani karke bharein",
+    "review_edit": "Confirm karne se pehle tabdeel karein",
+
+    "error_permission": "Microphone ki permission nahin mili. Browser settings mein allow karein.",
+    "error_no_speech": "Koi awaz nahi suni. Mic ke qareeb bol ke dekhein.",
+    "error_network": "Network ka masla hai. Connection check karein.",
+    "error_not_supported": "Yeh browser voice support nahin karta. Chrome ya Edge use karein.",
+    "error_try_again": "Kuch masla hua. Dobara try karein."
+  },
+  "Nav": {
+    "home": "Home",
+    "khata": "Khata",
+    "stock": "Stock",
+    "reports": "Reports",
+    "settings": "Settings"
+  }
+}

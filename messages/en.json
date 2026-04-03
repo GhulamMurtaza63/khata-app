@@ -1,0 +1,61 @@
+{
+  "Dashboard": {
+    "greeting": "Greeting, {name}!",
+    "friday_blessing": "Jummah Mubarak!",
+    "reminders_pending": "{count} reminders are pending today.",
+    "milna_hai": "Collect",
+    "dena_hai": "Pay",
+    "total_amount": "Total Amount",
+    "naya_khata": "New Ledger",
+    "entry": "Entry",
+    "voice": "Voice",
+    "ai_recommendation": "AI Business Recommendation",
+    "ai_cheeni_tip": "\"Stock up on 20kg sugar next week, demand will increase.\"",
+    "recent_activity": "Recent Activity",
+    "view_all": "View All",
+    "paisa_aaya": "Received",
+    "udhaar_diya": "Credit Given"
+  },
+  "AddEntry": {
+    "title": "New Ledger Entry",
+    "subtitle": "Quick Transaction",
+    "customer_name": "Customer Name",
+    "amount": "Amount (Rs.)",
+    "paisa_aaya": "PAYMENT IN",
+    "udhaar_diya": "GIVE CREDIT",
+
+    "switch_to_voice": "Switch to Voice Entry",
+    "switch_to_typing": "Switch to Typing",
+
+    "tap_to_speak": "Tap to Speak",
+    "tap_to_stop": "Tap to stop",
+    "tap_to_retry": "Tap mic to try again",
+    "listening": "Listening...",
+    "voice_result": "You said:",
+    "voice_suggestion": "e.g., 'Ali 500 credit'  or  'Ahmed hazaar aaya'",
+    "record_again": "Record Again",
+
+    "examples_label": "Try saying",
+    "example_1": "\"Ali 500 credit\"",
+    "example_2": "\"Ahmed do hazaar received\"",
+    "example_3": "\"Usman panso udhar\"",
+
+    "confidence_high": "✓ All fields detected",
+    "confidence_medium": "Partial match — please review",
+    "confidence_low": "Low confidence — please fill in",
+    "review_edit": "Edit fields below before confirming",
+
+    "error_permission": "Microphone access denied. Allow mic in browser settings.",
+    "error_no_speech": "No speech detected. Try speaking closer to the mic.",
+    "error_network": "Network error. Check your connection.",
+    "error_not_supported": "Voice not supported in this browser. Please use Chrome or Edge.",
+    "error_try_again": "Something went wrong. Please try again."
+  },
+  "Nav": {
+    "home": "Home",
+    "khata": "Ledger",
+    "stock": "Inventory",
+    "reports": "Reports",
+    "settings": "Settings"
+  }
+}
